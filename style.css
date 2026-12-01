@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: #e8edf5;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: min(100%, 340px);
+    padding: 20px;
+    border-radius: 20px;
+    background: #1d2735;
+    box-shadow: 0 16px 40px rgb(22 32 48 / 22%);
+}
+
+.display {
+    min-height: 112px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 8px;
+    padding: 12px 8px 20px;
+    color: #fff;
+    overflow: hidden;
+}
+
+.previous {
+    min-height: 20px;
+    color: #aab6c6;
+    font-size: 15px;
+}
+
+.current {
+    max-width: 100%;
+    font-size: clamp(32px, 12vw, 48px);
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    min-height: 58px;
+    border: 0;
+    border-radius: 12px;
+    background: #344255;
+    color: #fff;
+    font-size: 21px;
+    cursor: pointer;
+    transition: filter 120ms ease, transform 120ms ease;
+}
+
+button:hover {
+    filter: brightness(1.18);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+}
+
+button.function {
+    background: #536176;
+}
+
+button.operator {
+    background: #e99b38;
+}
+
+button.equals {
+    background: #3aa77a;
+}
+
+button.zero {
+    grid-column: span 2;
+}
